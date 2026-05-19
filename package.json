@@ -1,0 +1,68 @@
+{
+  "name": "mac-dark-pro-theme",
+  "displayName": "Mac Dark Pro",
+  "description": "A beautifully balanced dark theme for Visual Studio Code.",
+  "version": "1.0.0",
+  "publisher": "vinaycodes-io",
+  "author": {
+    "name": "Vinay",
+    "url": "https://github.com/vinaycodes-io"
+  },
+  "engines": {
+    "vscode": "^1.74.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "dark theme",
+    "xcode",
+    "mac",
+    "macos",
+    "apple",
+    "dark",
+    "color theme",
+    "xcode dark",
+    "native",
+    "typescript",
+    "react",
+    "python",
+    "swift",
+    "kotlin",
+    "rust",
+    "go",
+    "java",
+    "semantic",
+    "full stack",
+    "eye comfort",
+    "muted",
+    "warm",
+    "developer theme",
+    "purple",
+    "blue accent"
+  ],
+  "galleryBanner": {
+    "color": "#1E2021",
+    "theme": "dark"
+  },
+  "icon": "images/icon.png",
+  "homepage": "https://github.com/vinaycodes-io/mac-dark-pro-theme",
+  "bugs": {
+    "url": "https://github.com/vinaycodes-io/mac-dark-pro-theme/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/vinaycodes-io/mac-dark-pro-theme"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "label": "Mac Dark Pro",
+        "uiTheme": "vs-dark",
+        "path": "./themes/mac-dark-pro-color-theme.json"
+      }
+    ]
+  },
+  "license": "MIT"
+}
