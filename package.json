@@ -2,7 +2,7 @@
   "name": "mac-dark-pro-theme",
   "displayName": "Mac Dark Pro",
   "description": "A beautifully balanced dark theme for Visual Studio Code. Inspired by Xcode Dark. Two variants: Mac Dark Pro (original) and Mac Dark Pro Max (XCode-inspired syntax).",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "publisher": "vinaycodes-io",
   "author": {
     "name": "Vinay",
